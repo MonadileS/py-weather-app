@@ -1,0 +1,11 @@
+{
+    "search_placeholder": "Rechercher une ville...",
+    "wind": "Vitesse du vent",
+    "humidity": "Humidité",
+    "feels_like": "Ressenti",
+    "pressure": "Pression",
+    "visibility": "Visibilité",
+    "sunrise": "Lever du soleil",
+    "sunset": "Coucher du soleil",
+    "use_current_location": "Utiliser ma position actuelle"
+}

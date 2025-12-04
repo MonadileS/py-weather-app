@@ -1,0 +1,11 @@
+{
+    "search_placeholder": "ابحث عن مدينة...",
+    "wind": "سرعة الرياح",
+    "humidity": "الرطوبة",
+    "feels_like": "تشعر وكأنها",
+    "pressure": "الضغط",
+    "visibility": "الرؤية",
+    "sunrise": "شروق الشمس",
+    "sunset": "غروب الشمس",
+    "use_current_location": "استخدم موقعي الحالي"
+}
